@@ -1,0 +1,13 @@
+{
+  "version": "0.2",
+  "language": "en,uk,ru-ru,tr-tr,ro-ro,nitra",
+  "ignorePaths": ["**/node_modules/**", "**/vscode-extension/**", "**/.git/**", ".vscode", "report"],
+  "words": ["KUNNR"],
+  "import": [
+    "@nitra/cspell-dict/cspell-ext.json",
+    "@cspell/dict-ru_ru/cspell-ext.json",
+    "@cspell/dict-uk-ua/cspell-ext.json",
+    "@cspell/dict-tr-tr/cspell-ext.json",
+    "@cspell/dict-ro-ro/cspell-ext.json"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "kuta-root",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "repository": "https://github.com/nitra/kuta",
+  "license": "MIT",
+  "workspaces": []
+}
